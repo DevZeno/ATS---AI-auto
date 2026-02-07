@@ -8,6 +8,7 @@ const navLinks = [
     { href: "/", label: "Home" },
     { href: "/oplossing", label: "Oplossing" },
     { href: "/voor-wie", label: "Voor Wie" },
+    { href: "/case-studies", label: "Case Studies" },
     { href: "/over-ons", label: "Over Zeno" },
     { href: "/contact", label: "Contact" },
 ];

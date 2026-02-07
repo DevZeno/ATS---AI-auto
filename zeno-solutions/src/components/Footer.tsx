@@ -7,6 +7,7 @@ const footerLinks = {
         { href: "/contact", label: "AI Opportunity Scan" },
     ],
     bedrijf: [
+        { href: "/case-studies", label: "Case Studies" },
         { href: "/over-ons", label: "Over Zeno" },
         { href: "/contact", label: "Contact" },
     ],

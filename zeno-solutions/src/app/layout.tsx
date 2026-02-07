@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -38,6 +39,7 @@ export default function RootLayout({
   return (
     <html lang="nl">
       <body className={`${inter.variable} antialiased font-sans`}>
+        <GoogleAnalytics measurementId={process.env.NEXT_PUBLIC_GA_ID || ""} />
         {children}
       </body>
     </html>
